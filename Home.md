@@ -5,6 +5,7 @@
 * [Hide Welcome Panel](https://wordpress.org/support/topic/how-to-hide-welcome-panel/) in Dashboard
 * [Options values lost upon upgrade](https://wordpress.org/support/topic/menu-options-values-lost-upon-upgrade/#post-7147440) - not possible to change options.
 * [Hide Menu Item from 'Toolset' Plugin](https://github.com/bueltge/Adminimize/issues/72)
+* [Use custom menu order](https://github.com/bueltge/Adminimize/wiki/Custom-Menu-Order) 
 
 ## Hooks for changes
 [Filter Hooks](https://github.com/bueltge/Adminimize/wiki/Filter-Hooks)
