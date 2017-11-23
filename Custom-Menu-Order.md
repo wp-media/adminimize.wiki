@@ -21,3 +21,5 @@ function fb_reorder_admin_menu( $menu_order ) {
 	);
 }
 ```
+
+Small hint, if you use a custom menu order, the settings page of Adminimize need an update of the settings so that the menu settings area have also the same order of your custom menu.
