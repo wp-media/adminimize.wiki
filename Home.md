@@ -13,6 +13,7 @@
 
 ### How to video
 [![Identifying simple CSS selectors](http://img.youtube.com/vi/GQ1YO0xZ7WA/0.jpg)](http://www.youtube.com/watch?v=GQ1YO0xZ7WA)
+
 See on [YouTube](https://youtu.be/GQ1YO0xZ7WA)
 
 ## Hooks for changes
