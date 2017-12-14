@@ -8,5 +8,7 @@
 * [Hide Menu Item from 'Toolset' Plugin](https://github.com/bueltge/Adminimize/issues/72)
 * [Use custom menu order](https://github.com/bueltge/Adminimize/wiki/Custom-Menu-Order) 
 
+* [How to Determine Which CSS is Styling an Element or how find the css selector for custom options](https://atendesigngroup.com/blog/how-determine-which-css-styling-element) 
+
 ## Hooks for changes
 [Filter Hooks](https://github.com/bueltge/Adminimize/wiki/Filter-Hooks)
