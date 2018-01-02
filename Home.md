@@ -2,7 +2,7 @@
 
 * [Use Own (Custom) Options](https://wordpress.org/support/topic/plugin-adminimize-help-with-your-own-options/#post-1267837)
 * [Hide 'Visual Composer' Menu Item](https://wordpress.org/support/topic/hide-visual-composer/)
-* [Hide 'Eelementor' Menu Item](https://wordpress.org/support/topic/not-hiding-elementor-in-the-menu/#post-9749498)
+* [Hide 'Elementor' Menu Item](https://wordpress.org/support/topic/not-hiding-elementor-in-the-menu/#post-9749498)
 * [Hide Welcome Panel](https://wordpress.org/support/topic/how-to-hide-welcome-panel/) in Dashboard
 * [Options values lost upon upgrade](https://wordpress.org/support/topic/menu-options-values-lost-upon-upgrade/#post-7147440) - not possible to change options.
 * [Hide Menu Item from 'Toolset' Plugin](https://github.com/bueltge/Adminimize/issues/72)
