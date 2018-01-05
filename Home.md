@@ -7,6 +7,7 @@
 * [Options values lost upon upgrade](https://wordpress.org/support/topic/menu-options-values-lost-upon-upgrade/#post-7147440) - not possible to change options.
 * [Hide Menu Item from 'Toolset' Plugin](https://github.com/bueltge/Adminimize/issues/72)
 * [Use custom menu order](https://github.com/bueltge/Adminimize/wiki/Custom-Menu-Order) 
+* [Hide *Profile* (`profile.php`) Page for Roles, smaller Administrator](https://wordpress.org/support/topic/dein-profil-seite/#post-9837095)
 
 ## How to find a css selector
 * [How to Determine Which CSS is Styling an Element or how find the css selector for custom options](https://atendesigngroup.com/blog/how-determine-which-css-styling-element) 
