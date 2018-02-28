@@ -1,6 +1,7 @@
 ## FAQ, known topics
 
 * [Use Own (Custom) Options](https://wordpress.org/support/topic/plugin-adminimize-help-with-your-own-options/#post-1267837)
+* [Add YOUR OWN OPTIONS example](https://wordpress.org/support/topic/add-your-own-options-example/)
 * [Hide 'Visual Composer' Menu Item](https://wordpress.org/support/topic/hide-visual-composer/)
 * [Hide 'Elementor' Menu Item](https://wordpress.org/support/topic/not-hiding-elementor-in-the-menu/#post-9749498)
 * [Hide 'WooCommerce' Menu Items](https://wordpress.org/support/topic/not-hiding-woocommerce-menu-items/)
