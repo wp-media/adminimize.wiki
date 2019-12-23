@@ -32,6 +32,6 @@ Use this filter to add or remove a role name in Aadminimize options
 
 Make the options filterable, so we can modify what is saved before it's sent to the database.
 
-* *`mw_adminimize_minimenu_before_first_tr`* and _`mw_adminimize_minimenu_after_last_tr`_
+* *`mw_adminimize_minimenu_before_first_tr`* and __`mw_adminimize_minimenu_after_last_tr`__
 
-Add the possibility to add element *before the first* and _after the last_ row of the Minimenu.
+Add the possibility to add element *before the first* and __after the last__ row of the Minimenu.
