@@ -31,3 +31,7 @@ Use this filter to add or remove a role name in Aadminimize options
   * @param array  $_POST Post data.
 
 Make the options filterable, so we can modify what is saved before it's sent to the database.
+
+* *`mw_adminimize_minimenu_before_first_tr`* and _`mw_adminimize_minimenu_after_last_tr`_
+
+Add the possibility to add element *before the first* and _after the last_ row of the Minimenu.
