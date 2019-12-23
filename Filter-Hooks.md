@@ -19,7 +19,7 @@ Use this filter to force Adminimize options per site on multisite
 
 Use this filter to add or remove a role in Adminimize options 
 
-* `adminimize_user_roles_names_filter
+* `adminimize_user_roles_names_filter`
 
 Use this filter to add or remove a role name in Aadminimize options
 
