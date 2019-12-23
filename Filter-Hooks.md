@@ -25,9 +25,9 @@ Use this filter to add or remove a role name in Aadminimize options
 
 * `mw_adminimize_options_before_update`
 
-@since 1.11.6
-@param array  $adminimizeoptions the original options.
-@param array $user_roles Array of the user roles.
-@param array  $_POST Post data.
+  * @since 1.11.6
+  * @param array  $adminimizeoptions the original options.
+  * @param array $user_roles Array of the user roles.
+  * @param array  $_POST Post data.
 
 Make the options filterable, so we can modify what is saved before it's sent to the database.
