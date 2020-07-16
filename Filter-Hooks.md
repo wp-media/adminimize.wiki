@@ -21,17 +21,17 @@ Use this filter to add or remove a role in Adminimize options
 
 * `adminimize_user_roles_names_filter`
 
-Use this filter to add or remove a role name in Aadminimize options
+Use this filter to add or remove a role name in Adminimize options
 
-* `mw_adminimize_options_before_update`
+* `apply_filters( 'mw_adminimize_options_before_update', $adminimizeoptions, $user_roles, $_POST )`
 
-  * @since 1.11.6
-  * @param array  $adminimizeoptions the original options.
-  * @param array $user_roles Array of the user roles.
-  * @param array  $_POST Post data.
+  * since Version 1.11.6
+  * param array  `$adminimizeoptions` the original options.
+  * param array `$user_roles` Array of the user roles.
+  * param array  `$_POST` Post data.
 
 Make the options filterable, so we can modify what is saved before it's sent to the database.
 
-* *`mw_adminimize_minimenu_before_first_tr`* and __`mw_adminimize_minimenu_after_last_tr`__
+* `mw_adminimize_minimenu_before_first_tr` and `mw_adminimize_minimenu_after_last_tr`
 
-Add the possibility to add element *before the first* and __after the last__ row of the Minimenu.
+Add the possibility to add element *before the first* and __after the last__ row of the 'Minimenu' on the settings page.
