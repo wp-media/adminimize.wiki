@@ -11,6 +11,7 @@
 * [Use custom menu order](https://github.com/bueltge/Adminimize/wiki/Custom-Menu-Order) 
 * [Hide *Profile* (`profile.php`) Page for Roles, smaller Administrator](https://wordpress.org/support/topic/dein-profil-seite/#post-9837095)
 * [Multisite Support](https://wordpress.org/support/topic/multisite-support-240/#post-9982253)
+* [(lost) Access to the settings page](https://github.com/bueltge/adminimize/wiki/Access-to-the-settings-page)
 
 ## How to find a css selector
 * [How to Determine Which CSS is Styling an Element or how find the css selector for custom options](https://atendesigngroup.com/blog/how-determine-which-css-styling-element) 
