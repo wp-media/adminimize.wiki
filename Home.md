@@ -13,15 +13,14 @@
 * [Multisite Support](https://wordpress.org/support/topic/multisite-support-240/#post-9982253)
 * [(lost) Access to the settings page](https://github.com/bueltge/adminimize/wiki/Access-to-the-settings-page)
 
-## How to find a css selector
-* [How to Determine Which CSS is Styling an Element or how find the css selector for custom options](https://atendesigngroup.com/blog/how-determine-which-css-styling-element) 
-
 ## How to add custom options to hide areas
 * [Hide custom area from backend](https://github.com/bueltge/adminimize/wiki/Hide-custom-area-from-backend)
 
+## How to find a css selector
+* [How to Determine Which CSS is Styling an Element or how find the css selector for custom options](https://atendesigngroup.com/blog/how-determine-which-css-styling-element) 
+
 ### How to video
 [![Identifying simple CSS selectors](http://img.youtube.com/vi/GQ1YO0xZ7WA/0.jpg)](http://www.youtube.com/watch?v=GQ1YO0xZ7WA)
-
 See on [YouTube](https://youtu.be/GQ1YO0xZ7WA)
 
 ## Hooks for changes
