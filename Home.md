@@ -12,6 +12,7 @@
 * [Hide *Profile* (`profile.php`) Page for Roles, smaller Administrator](https://wordpress.org/support/topic/dein-profil-seite/#post-9837095)
 * [Multisite Support](https://wordpress.org/support/topic/multisite-support-240/#post-9982253)
 * [(lost) Access to the settings page](https://github.com/bueltge/adminimize/wiki/Access-to-the-settings-page)
+* [Debug Helper](https://github.com/wp-media/adminimize/wiki/Debug-Helper)
 
 ## How to add custom options to hide areas
 * [Hide custom area from backend](https://github.com/bueltge/adminimize/wiki/Hide-custom-area-from-backend)
