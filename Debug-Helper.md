@@ -5,3 +5,6 @@ The plugin has an option to activate a Debug Helper. That means, if you activate
 
 ## Example of output on the core backend page tools.php
 ![image](https://github.com/wp-media/adminimize/assets/133425/b6118e1b-7831-45df-bb78-de19a5806563)
+
+## Note
+You should deactivate this feature if it is not in use for debugging. Because the function print the output via JavaScript directly to the browser. This can destroy some other scripts and maybe disturbing the performance.
